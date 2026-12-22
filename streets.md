@@ -57,10 +57,10 @@ Good to know:
 
 - **Ctrl+Z** in the level takes the whole city back in one step.
 - **Seed**: the number under the settings reproduces the city. Type it and press **Use** (with the same settings) to get the same city again.
-- **Replace the previous generated city** is on by default. Turn it off to place another city next to what already stands in the level. Roads and buildings outside the generated city are never removed, but changes you made inside it are replaced with it.
-- The result is made of normal roads and copies: move or delete buildings, change the roads, right-click a building to edit it, or use **Shuffle layout** in **Blocks**.
-- The designs are saved in the **Buildings** tab as `City …`. After trying several cities, **Remove unused city buildings** moves the ones that no longer stand in this level to `BuildGen/trash`.
-- Historic styles have a natural height limit; with a high average the panel tells you the height it really reached.
+- **Replace the previous generated city** is on by default. Turn it off to place another city next to what already stands in the level. Roads you draw and buildings you place yourself are never removed – if they stand in the way, the new city is laid next to them. A city with baked buildings is kept too.
+- The result is made of normal roads and copies: move or delete buildings, change the roads, right-click a building to edit it, or use **Shuffle layout** in **Blocks** (it refills the blocks from the buildings ticked there, so tick only the `City …` ones first; the number of buildings can change).
+- The designs are saved in the **Buildings** tab as `City …`. After trying several cities, **Remove unused city buildings** moves the ones that no longer stand in this level to `BuildGen/trash`. If you saved the level under another name, that copy of the city stays, but its buildings can no longer be edited.
+- Sci-fi buildings are at least 9 m high (whole 4.5 m floors) and no building is higher than about 100 m. Historic styles have a natural height limit; with a high average the panel tells you the height it really reached.
 - Many designs need more memory. On a PC with 16 GB RAM keep **Designs** around 12.
 
 ![A generated Roman town](img/city_roman.jpg)
