@@ -8,6 +8,8 @@ title: Custom styles
 
 A style is a folder with a `style.json` file. A custom style is based on one of the built-in Sci-Fi styles and replaces some of its models and materials. The generator then builds buildings with your pieces.
 
+> **Using an AI agent?** The plugin includes a skill that guides it through the whole job: [Create a style with an AI agent](ai-agent-styles.md).
+
 Styles live in your project at `<Project>/BuildGen/Generator/styles/<key>/`.
 
 ## style.json
@@ -32,6 +34,8 @@ Each base style has a **contract** (`styles/_contract/<base>.json`) that lists i
 
 ## Workflow
 
+A slot that has no material in your model and no entry in `slots` stays the engine's default grey. OBJ files never bring materials, so cover their slots in `slots`.
+
 1. Create `styles/<key>/style.json`.
 2. Put your models into `styles/<key>/models/<piece name>.fbx` (or `.obj`, `.glb`, `.gltf`). The piece names come from the contract.
 3. Run `BuildGen.ImportStyle <key>` – models are imported to `/Game/BuildGen/Styles/<key>/`, `assets` is filled in and the style is checked.
@@ -40,4 +44,4 @@ Each base style has a **contract** (`styles/_contract/<base>.json`) that lists i
 
 `BuildGen.TestStyle <key>` builds a few test buildings with screenshots into `styles/<key>/test/`.
 
-Next: [Console commands, files and troubleshooting →](reference.md)
+Next: [Create a style with an AI agent →](ai-agent-styles.md)
