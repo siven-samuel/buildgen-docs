@@ -6,7 +6,7 @@ title: Streets, blocks and Bake
 
 # Streets, blocks and Bake
 
-The **Streets** tab turns saved buildings into a town. It has four sub-tabs: **Buildings**, **Roads**, **Blocks** and **Lights**.
+The **Streets** tab turns saved buildings into a town. It has five sub-tabs: **Buildings**, **Roads**, **Blocks**, **Lights** and **City**. If you just want a whole town quickly, start with [Generate City](#city--generate-a-whole-city).
 
 ## Buildings – place copies
 
@@ -33,6 +33,37 @@ Street pieces are split into grid chunks (`BG_Street_x_y`), which works with Wor
 ## Blocks – fill with buildings
 
 The area between roads becomes a block. In **Blocks** choose **Buildings to use**, the **Spacing** (0 / 2 / 5 / 10 m) and click **Fill block**. **Shuffle layout** tries another arrangement, **Clear** empties the block.
+
+## City – generate a whole city
+
+**Generate City** makes the buildings, lays the streets in a grid and fills the blocks in one go.
+
+![A generated sci-fi city with its settings](img/city_scifi.jpg)
+
+1. Open **Streets → City**.
+2. Set the city:
+
+   | Setting | What it does |
+   |---|---|
+   | **Buildings** | Exact number of buildings in the city (4–150) |
+   | **Avg. height** | Average height of the buildings (6–80 m); single buildings are about 0.6–1.4× of it |
+   | **Style** | The same list as in the [randomizer](randomizer.md): one style, *Sci-Fi mix* or *Historic mix*. Streets use the matching street style |
+   | **Designs** | How many different buildings are generated (2–24); the rest of the city are copies of them, some mirrored |
+   | **Trees** | Trees along the sidewalks (in street styles that have them) |
+
+3. Click **Generate City**. Each design takes a few seconds, then the city appears at once and the camera moves to it.
+
+Good to know:
+
+- **Ctrl+Z** in the level takes the whole city back in one step.
+- **Seed**: the number under the settings reproduces the city. Type it and press **Use** (with the same settings) to get the same city again.
+- **Replace the previous generated city** is on by default. Turn it off to place another city next to what already stands in the level. Roads and buildings outside the generated city are never removed, but changes you made inside it are replaced with it.
+- The result is made of normal roads and copies: move or delete buildings, change the roads, right-click a building to edit it, or use **Shuffle layout** in **Blocks**.
+- The designs are saved in the **Buildings** tab as `City …`. After trying several cities, **Remove unused city buildings** moves the ones that no longer stand in this level to `BuildGen/trash`.
+- Historic styles have a natural height limit; with a high average the panel tells you the height it really reached.
+- Many designs need more memory. On a PC with 16 GB RAM keep **Designs** around 12.
+
+![A generated Roman town](img/city_roman.jpg)
 
 ## Lights
 

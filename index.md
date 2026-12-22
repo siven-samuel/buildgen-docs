@@ -14,7 +14,7 @@ BuildGen builds complete buildings and streets inside the Unreal Editor. You blo
 2. [Building editor](building-editor.md) – shapes, openings, keys
 3. [Look settings](look.md) – styles, windows, plates, wear, decorations
 4. [Randomizer and seed](randomizer.md)
-5. [Streets, blocks and Bake](streets.md)
+5. [Streets, blocks, Generate City and Bake](streets.md)
 6. [PCG node "BuildGen Buildings"](pcg-node.md)
 7. [Runtime city](runtime-city.md)
 8. [Custom styles](custom-styles.md)
